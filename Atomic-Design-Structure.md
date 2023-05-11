@@ -32,6 +32,7 @@
 - Recently Completed section (max 4 books in a grid layout)
 - New Additions section (max 5 books in a tabular form)
 - Add New Book (button + form; this can be used on Dashboard as well as My Collections page)
+- Edit Book Form (for Updating Book Details, Updating Reading Progress, Adding Personal Notes/Summary/Review and Ratings)
 - Collection Grid view
 - Collection Table view
 - Filtering & Sorting (to be added to both Collection Grid view and Collection Table view)
